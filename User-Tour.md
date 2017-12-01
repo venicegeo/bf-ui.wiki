@@ -35,6 +35,7 @@ Various values used in the tour are read from the configuration file, `src/confi
 
 ```javascript
 export const TOUR = {
+  algorithm: ':nth-child(3)',
   /*
   apiKeyInstructions: `
     To get an API key, ask the experts at <a
@@ -62,6 +63,7 @@ export const TOUR = {
 }
 ```
 
+  * `algorithm` — _(required)_ Which algorithm to use in the list of compatible algorithms for running the job.  There is nothing in the DOM structure that I can use to identify an algorithm, so this value should be a pseudo-selector like `:first-child`, `:last-child`, or `:nth-child(2)`.
   * `apiKeyInstructions` — _(required)_ Instructions on how to get an API key.  This will be displayed inside a `<div/>` element.
   * `basemap` — _(required)_ Which basemap will be used for the tour.
   * `bbox` — _(required)_ What boundary box will be drawn and used to search for imagery.  The center of this box is used when shifting the map to the area of interest.
